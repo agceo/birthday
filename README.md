@@ -17,7 +17,7 @@ It helps users remember important birthdays without manually sending emails.
 - Custom birthday messages.
 - Optional inline birthday images or attachments.
 - Recipient timezone support.
-- Duplicate email prevention using LastSent.
+- Duplicate email prevention using LastSent. 
 - Customizable email subject and message templates.
 
 ## 🛠️ Technologies Used
